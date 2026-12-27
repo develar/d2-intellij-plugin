@@ -14,7 +14,7 @@ plugins {
   id("java")
   id("org.jetbrains.kotlin.jvm") version "2.0.21"
   id("org.jetbrains.intellij") version "1.17.4"
-  id("org.jetbrains.changelog") version "2.2.1"
+  id("org.jetbrains.changelog") version "2.5.0"
   id("org.jetbrains.qodana") version "2024.2.6"
   id("org.jetbrains.kotlinx.kover") version "0.7.6"
 
